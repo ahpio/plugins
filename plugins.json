@@ -32,7 +32,8 @@
       "source": "@ahpd/activepieces",
       "since": "0.14.0",
       "categories": [
-        "connector"
+        "connector",
+        "tool"
       ],
       "author": "Softov",
       "license": "MIT",
@@ -157,6 +158,9 @@
       "description": "Delivers push notifications to connected devices when agent sessions require user attention.",
       "source": "@ahpd/push",
       "since": "0.14.0",
+      "categories": [
+        "notification"
+      ],
       "author": "Softov",
       "license": "MIT",
       "repository": "https://github.com/ahpio/ahpd/tree/main/packages/push",
@@ -201,6 +205,10 @@
       "description": "A Dev Tunnel that forwards the bound port, so a client reaches the daemon from anywhere.",
       "source": "@ahpd/tunnel-devtunnel",
       "since": "0.14.0",
+      "categories": [
+        "tunnel",
+        "connector"
+      ],
       "author": "Softov",
       "license": "MIT",
       "repository": "https://github.com/ahpio/ahpd/tree/main/packages/tunnel-devtunnel",
