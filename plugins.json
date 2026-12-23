@@ -255,6 +255,45 @@
       "author": "Softov",
       "license": "MIT",
       "repository": "https://github.com/ahpio/ahpw"
+    },
+    {
+      "id": "messaging",
+      "name": "Messaging",
+      "description": "Contacts and conversations from WhatsApp and other platforms, in one inbox.",
+      "source": "@ahpd/messaging",
+      "since": "0.18.0",
+      "categories": [
+        "connector"
+      ],
+      "author": "Softov",
+      "license": "MIT",
+      "repository": "https://github.com/ahpio/ahpd/tree/main/packages/messaging"
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp Business",
+      "description": "WhatsApp through the WhatsApp Business Cloud API, as a messaging platform and connector actions.",
+      "source": "@ahpd/whatsapp",
+      "since": "0.18.0",
+      "categories": [
+        "connector"
+      ],
+      "author": "Softov",
+      "license": "MIT",
+      "repository": "https://github.com/ahpio/ahpd/tree/main/packages/whatsapp"
+    },
+    {
+      "id": "flow",
+      "name": "Flow",
+      "description": "Flows that answer conversations with no model: menus, questions, tools and handoffs.",
+      "source": "@ahpd/flow",
+      "since": "0.18.0",
+      "categories": [
+        "agent"
+      ],
+      "author": "Softov",
+      "license": "MIT",
+      "repository": "https://github.com/ahpio/ahpd/tree/main/packages/flow"
     }
   ]
 }
